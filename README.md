@@ -89,41 +89,6 @@ I'm passionate about programming, software development, problem-solving and expl
 
 ---
 
-## 🧰 My Developer Toolkit
-
-<div align="center">
-
-### 💻 Development Environment
-
-<img src="[https://skillicons.dev/icons?i=vscode,git,github,windows,powershell,npm](https://skillicons.dev/icons?i=vscode,git,github,windows,powershell,npm)" />
-
-### 🌐 Frontend Development
-
-<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,nextjs,vite](https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,nextjs,vite)" />
-
-### ⚙️ Backend Development
-
-<img src="[https://skillicons.dev/icons?i=nodejs,express,python,java](https://skillicons.dev/icons?i=nodejs,express,python,java)" />
-
-### 🗄️ Databases & Data Tools***
-
-<img src="[https://skillicons.dev/icons?i=mongodb,mysql,postgres](https://skillicons.dev/icons?i=mongodb,mysql,postgres)" />
-
-### 🤖 AI & Machine Learning
-
-<img src="[https://skillicons.dev/icons?i=python,numpy,pytorch,tensorflow,sklearn](https://skillicons.dev/icons?i=python,numpy,pytorch,tensorflow,sklearn)" />
-
-### 🔌 APIs & Integrations
-
-<img src="[https://img.shields.io/badge/REST%20API-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/REST%20API-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)" /> <img src="[https://img.shields.io/badge/TMDB-01B4E4?style=for-the-badge&logo=themoviedatabase&logoColor=white](https://img.shields.io/badge/TMDB-01B4E4?style=for-the-badge\&logo=themoviedatabase\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge\&logo=googlegemini\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Razorpay-0C2451?style=for-the-badge&logo=razorpay&logoColor=white](https://img.shields.io/badge/Razorpay-0C2451?style=for-the-badge\&logo=razorpay\&logoColor=white)" />***
-
-### 🚀 Deployment & Cloud
-
-<img src="[https://skillicons.dev/icons?i=vercel,render,docker,github](https://skillicons.dev/icons?i=vercel,render,docker,github)" />
-
-</div>
-
----
 
 
 
