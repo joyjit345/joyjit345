@@ -110,21 +110,7 @@ alt="Top Languages"/>
 ---
 
 
-🏆 GitHub Achievements
 
-<div align="center">
-
-<!-- GITHUB PROFILE TROPHIES -->
-
-<img src="https://github-profile-trophy.vercel.app/?username=joyjit345&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&margin-h=8&column=4&row=2" width="100%" alt="GitHub Profile Trophies" />
-
-<br/><br/>
-
-<!-- GITHUB ACHIEVEMENTS CARD -->
-
-<a href="https://github.com/joyjit345">   <img     src="https://github-readme-stats.vercel.app/api?username=joyjit345&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github"     width="70%"     alt="GitHub Profile Achievements"   /> </a>
-
-<br/><br/>
 
 ## 🐍 My Contributions
 
